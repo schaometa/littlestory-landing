@@ -1,0 +1,9 @@
+# robots.txt — LittleStory landing page
+# https://littlestory.readbuddyapp.com/
+
+User-agent: *
+Allow: /
+# Build helpers, not content
+Disallow: /tools/
+
+Sitemap: https://littlestory.readbuddyapp.com/sitemap.xml

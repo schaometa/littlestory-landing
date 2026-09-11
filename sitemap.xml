@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://littlestory.readbuddyapp.com/</loc>
+    <lastmod>2026-09-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://littlestory.readbuddyapp.com/assets/og-cover.jpg</image:loc>
+      <image:title>LittleStory — AI bedtime stories for kids</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://littlestory.readbuddyapp.com/assets/hero-home.webp</image:loc>
+      <image:title>LittleStory app home screen</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://littlestory.readbuddyapp.com/privacy</loc>
+    <lastmod>2026-09-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://littlestory.readbuddyapp.com/delete-account</loc>
+    <lastmod>2026-09-10</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+</urlset>
