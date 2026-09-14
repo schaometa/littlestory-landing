@@ -5,5 +5,9 @@ User-agent: *
 Allow: /
 # Build helpers, not content
 Disallow: /tools/
+# Cloudflare-managed internal endpoints (/cdn-cgi/trace, /cdn-cgi/l/email-protection,
+# /cdn-cgi/challenge-platform, /cdn-cgi/image, ...). Not site content; crawling them
+# throws errors in GSC. Cloudflare recommends blocking them explicitly.
+Disallow: /cdn-cgi/
 
 Sitemap: https://littlestory.readbuddyapp.com/sitemap.xml
