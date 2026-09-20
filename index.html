@@ -365,6 +365,9 @@ strong{font-weight:800}
 }
 .wordmark:hover{color:var(--plum)}
 .wordmark img{width:32px;height:32px;border-radius:10px}
+.masthead__brand{display:flex;align-items:center;gap:38px;flex:0 0 auto}
+.masthead__badge{display:inline-flex;align-items:center;flex:0 0 auto}
+.masthead__badge img{display:block}
 .navlist{display:flex;gap:clamp(10px,1.8vw,26px);margin-left:auto;flex-wrap:wrap}
 .navlist a{
   color:var(--plum-soft);text-decoration:none;font-size:.76rem;
@@ -374,7 +377,8 @@ strong{font-weight:800}
 .navlist a:hover{color:var(--plum);border-color:var(--rose)}
 @media (max-width:860px){
   .masthead__in{flex-wrap:wrap;gap:8px 16px;padding-block:12px;min-height:0}
-  .navlist{order:3;flex-basis:100%;margin-left:0;gap:16px;justify-content:flex-start}
+  .masthead__badge{display:none}
+  .navlist{order:3;flex-basis:100%;margin-left:0;gap:16px;justify-content:flex-end}
   .masthead .btn{margin-left:auto}
 }
 
@@ -615,10 +619,15 @@ strong{font-weight:800}
 
 <header class="masthead">
   <div class="shell masthead__in">
-    <a class="wordmark" href="/">
-      <img src="assets/icon-192.png" alt="" width="32" height="32" role="presentation">
-      LittleStory
-    </a>
+    <div class="masthead__brand">
+      <a class="wordmark" href="/">
+        <img src="assets/icon-192.png" alt="" width="32" height="32" role="presentation">
+        LittleStory
+      </a>
+      <a class="masthead__badge" href="https://ailorde.com/?ref=littlestory" target="_blank" rel="noopener">
+        <img src="https://ailorde.com/assets/badge/badge-light.svg" alt="Featured on ailorde.com" width="124" height="40">
+      </a>
+    </div>
     <nav aria-label="Primary">
       <ul class="navlist">
         <li><a href="#how-it-works">How it works</a></li>
