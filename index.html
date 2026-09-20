@@ -368,7 +368,8 @@ strong{font-weight:800}
 .masthead__brand{display:flex;align-items:center;gap:38px;flex:0 0 auto}
 .masthead__badge{display:inline-flex;align-items:center;flex:0 0 auto}
 .masthead__badge img{display:block}
-.navlist{display:flex;gap:clamp(10px,1.8vw,26px);margin-left:auto;flex-wrap:wrap}
+.masthead__in>nav{margin-left:auto}
+.navlist{display:flex;gap:clamp(10px,1.8vw,26px);flex-wrap:wrap}
 .navlist a{
   color:var(--plum-soft);text-decoration:none;font-size:.76rem;
   padding:7px 0;border-bottom:2px solid transparent;
@@ -378,7 +379,8 @@ strong{font-weight:800}
 @media (max-width:860px){
   .masthead__in{flex-wrap:wrap;gap:8px 16px;padding-block:12px;min-height:0}
   .masthead__badge{display:none}
-  .navlist{order:3;flex-basis:100%;margin-left:0;gap:16px;justify-content:flex-end}
+  .masthead__in>nav{order:3;flex-basis:100%;margin-left:0}
+  .navlist{gap:16px;justify-content:flex-end}
   .masthead .btn{margin-left:auto}
 }
 
