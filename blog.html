@@ -131,6 +131,9 @@ strong{font-weight:800}
 .card .tag{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--rose-ink);background:var(--blush);border-radius:999px;padding:5px 12px;margin-bottom:14px}
 .card h3{margin-bottom:10px}
 .card p{color:var(--plum-soft);font-size:.98rem}
+.card .read-more{display:inline-block;margin-top:12px;color:var(--rose-ink);font-weight:700;font-size:.92rem}
+.card a:hover h3{color:var(--rose-ink)}
+.card-link{color:inherit}
 
 /* ============================== FOOTER ============================== */
 .site-footer{background:var(--plum);color:rgba(255,255,255,.7);padding:clamp(40px,5vw,64px) 0 clamp(26px,3vw,38px)}
@@ -187,23 +190,16 @@ strong{font-weight:800}
 
   <section class="posts">
     <div class="shell">
-      <p class="empty-note">Our first articles are on the way. Here's a taste of what we'll be writing about.</p>
+      <p class="empty-note">Fresh ideas for calmer bedtimes — published regularly.</p>
       <ul class="post-grid">
         <li class="card">
-          <span class="tag">Coming soon</span>
-          <h3>What makes a bedtime story actually work</h3>
-          <p>The small things that help a story settle a child — pacing, repetition and a familiar voice — and how to use them.</p>
-        </li>
-        <li class="card">
-          <span class="tag">Coming soon</span>
-          <h3>From a family photo to tonight's story</h3>
-          <p>How a photo, a voice note and a one-line memory become a personalized, illustrated bedtime story.</p>
-        </li>
-        <li class="card">
-          <span class="tag">Coming soon</span>
-          <h3>Reading aloud in your own voice</h3>
-          <p>Why a parent's voice helps at bedtime, and how voice cloning works inside LittleStory.</p>
-        </li>
+  <a href="/blog/posts/photo-to-bedtime-story" class="card-link" style="text-decoration:none;color:inherit;display:block">
+    <span class="tag">2026-09-21</span>
+    <h3>How a Family Photo Becomes Tonight’s Bedtime Story</h3>
+    <p>Learn how a single photo, a short voice note and one sentence from your day turn into a personalized, illustrated bedtime story.</p>
+    <span class="read-more">Read the story →</span>
+  </a>
+</li>
       </ul>
     </div>
   </section>
