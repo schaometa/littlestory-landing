@@ -1,0 +1,16 @@
+# LittleStory
+
+> LittleStory is an Android app that turns family photos into personalised, illustrated bedtime stories for children, narrated aloud — including in a cloned parent's voice.
+
+## Pages
+
+- [Home](https://littlestory.readbuddyapp.com/): What LittleStory does, how it works, voices, pricing and FAQ.
+- [Blog](https://littlestory.readbuddyapp.com/blog): Stories and notes on bedtime reading, voice cloning and building LittleStory.
+- [Privacy Policy](https://littlestory.readbuddyapp.com/privacy): How family photos, voice recordings and child-related data are handled.
+- [Terms of Service](https://littlestory.readbuddyapp.com/terms): Terms for using the LittleStory app and website.
+- [Delete Account](https://littlestory.readbuddyapp.com/delete-account): How to delete an account and its data.
+- [Accessibility](https://littlestory.readbuddyapp.com/accessibility): Accessibility commitment and how to report a barrier.
+
+## App
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.littlestory.app): LittleStory: AI Bedtime (com.littlestory.app), free with optional premium subscription.
